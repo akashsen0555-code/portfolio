@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akash Sen - B.Tech Computer Science & Technology Student Portfolio at JIS College of Engineering. Software Developer, AI Enthusiast, and DSA Explorer.">
+  <meta name="keywords" content="Akash Sen, Portfolio, Computer Science, JIS College of Engineering, Python, C++, Java, Data Structures, Web Development, Artificial Intelligence">
+  <meta name="author" content="Akash Sen">
+  <meta name="theme-color" content="#0a0f1d">
+  
+  <title>Akash Sen | Computer Science Student & Software Developer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts: Outfit, Inter, & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6.4 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Particle Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Custom Cursor Glow (Desktop) -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        <span class="logo-text">Akash<span class="logo-accent">.Dev</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta-mobile">
+          <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-outline btn-sm nav-cta-desktop">Get In Touch</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-badge" data-aos="fade-down">
+            <span class="status-dot"></span>
+            <span>Available for Internships & Collaborations</span>
+          </div>
+
+          <h1 class="hero-title" data-aos="fade-up">
+            Hi, I'm <span class="gradient-text">Akash Sen</span>
+          </h1>
+
+          <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
+            I am a <span class="typing-container"><span id="typing-text"></span><span class="typing-cursor">|</span></span>
+          </h2>
+
+          <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+            B.Tech Computer Science & Technology student at <strong>JIS College of Engineering</strong>. 
+            Passionate about Artificial Intelligence, Software Development, and Data Structures & Algorithms. 
+            I build elegant code and efficient digital experiences.
+          </p>
+
+          <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Contact Me</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </a>
+          </div>
+
+          <div class="hero-socials" data-aos="fade-up" data-aos-delay="400">
+            <span class="socials-label">Connect with me:</span>
+            <div class="social-links-inline">
+              <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/akash-sen-9b0124389" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:akashsen.contact@example.com" class="social-icon" aria-label="Email Me">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos="zoom-in" data-aos-delay="200">
+          <div class="avatar-card glass-card">
+            <div class="card-glow"></div>
+            <div class="avatar-frame">
+              <img src="akash.jpeg" alt="Akash Sen - Software Developer" class="avatar-img">
+            </div>
+            
+            <!-- Floating Tech Badges -->
+            <div class="floating-badge badge-1">
+              <i class="fa-brands fa-python"></i>
+              <span>Python & AI</span>
+            </div>
+            <div class="floating-badge badge-2">
+              <i class="fa-solid fa-code"></i>
+              <span>C++ & DSA</span>
+            </div>
+            <div class="floating-badge badge-3">
+              <i class="fa-brands fa-java"></i>
+              <span>Java Dev</span>
+            </div>
+            <div class="floating-badge badge-4">
+              <i class="fa-brands fa-js"></i>
+              <span>Web Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down-btn" aria-label="Scroll Down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="about section-padding" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Get to know me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-card glass-card">
+            <h3 class="about-heading">
+              <i class="fa-solid fa-terminal gradient-icon"></i>
+              Engineering Future Solutions with Code & Logic
+            </h3>
+            <p class="about-bio">
+              Hello! I'm <strong>Akash Sen</strong>, a driven Computer Science & Technology student currently pursuing my B.Tech degree at <strong>JIS College of Engineering</strong>. 
+              My fascination with technology stems from a deep curiosity about how intelligent systems function and how scalable software can solve complex real-world challenges.
+            </p>
+            <p class="about-bio">
+              I specialize in core programming using <strong>C, C++, Java, and Python</strong>, with a continuous focus on refining my <strong>Data Structures & Algorithms (DSA)</strong> problem-solving abilities. Additionally, I am enthusiastic about modern Web Development using <strong>HTML5, CSS3, and JavaScript</strong>, creating interactive, responsive, and visually appealing applications.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Strong DSA & Logical Problem Solving</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Proficient in C, C++, Java & Python</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>AI & Emerging Tech Exploration</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-circle-check check-icon"></i>
+                <span>Modern Responsive Web UI/UX</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="stat-card glass-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">B.Tech CST</h4>
+                <p class="stat-label">JIS College of Engg.</p>
+              </div>
+            </div>
+
+            <div class="stat-card glass-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">4+</h4>
+                <p class="stat-label">Core Languages</p>
+              </div>
+            </div>
+
+            <div class="stat-card glass-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">AI / ML</h4>
+                <p class="stat-label">Keen Interest Area</p>
+              </div>
+            </div>
+
+            <div class="stat-card glass-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">Web Dev</h4>
+                <p class="stat-label">HTML, CSS & JS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills section-padding" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">My Technical Proficiency</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="tab-btn active" data-filter="all">All Skills</button>
+          <button class="tab-btn" data-filter="languages">Languages</button>
+          <button class="tab-btn" data-filter="core">Core CS & AI</button>
+          <button class="tab-btn" data-filter="web">Web Dev</button>
+          <button class="tab-btn" data-filter="tools">Tools & Environment</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- C / C++ Card -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-head">
+              <div class="skill-icon-box cpp">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>C / C++ Programming</h3>
+                <span class="skill-category-tag">Languages</span>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <p class="skill-desc">Strong foundation in system programming, memory management, pointer arithmetic, and OOPs.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="90%"></div>
+            </div>
+          </div>
+
+          <!-- Java Card -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-head">
+              <div class="skill-icon-box java">
+                <i class="fa-brands fa-java"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>Java</h3>
+                <span class="skill-category-tag">Languages</span>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <p class="skill-desc">Object-oriented software design, collections framework, multi-threading, and backend logic.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="85%"></div>
+            </div>
+          </div>
+
+          <!-- Python Card -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-head">
+              <div class="skill-icon-box python">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>Python</h3>
+                <span class="skill-category-tag">Languages & AI</span>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <p class="skill-desc">Versatile scripting, data manipulation, algorithm implementation, and AI/ML fundamentals.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="88%"></div>
+            </div>
+          </div>
+
+          <!-- Data Structures & Algorithms -->
+          <div class="skill-card glass-card" data-category="core">
+            <div class="skill-head">
+              <div class="skill-icon-box dsa">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>Data Structures & Algorithms</h3>
+                <span class="skill-category-tag">Core CS</span>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <p class="skill-desc">Trees, Graphs, Dynamic Programming, Sorting/Searching, Time & Space Complexity analysis.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="88%"></div>
+            </div>
+          </div>
+
+          <!-- Artificial Intelligence -->
+          <div class="skill-card glass-card" data-category="core">
+            <div class="skill-head">
+              <div class="skill-icon-box ai">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>Artificial Intelligence</h3>
+                <span class="skill-category-tag">Emerging Tech</span>
+              </div>
+              <span class="skill-percent">78%</span>
+            </div>
+            <p class="skill-desc">Search algorithms, neural networks concept, machine learning pipelines, and intelligent agents.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="78%"></div>
+            </div>
+          </div>
+
+          <!-- HTML5 & CSS3 -->
+          <div class="skill-card glass-card" data-category="web">
+            <div class="skill-head">
+              <div class="skill-icon-box html">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>HTML5 & CSS3</h3>
+                <span class="skill-category-tag">Web Dev</span>
+              </div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <p class="skill-desc">Semantic HTML, Responsive Flexbox/Grid layouts, Glassmorphism, CSS Variables, & Keyframe animations.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="95%"></div>
+            </div>
+          </div>
+
+          <!-- JavaScript ES6+ -->
+          <div class="skill-card glass-card" data-category="web">
+            <div class="skill-head">
+              <div class="skill-icon-box js">
+                <i class="fa-brands fa-js"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>JavaScript (ES6+)</h3>
+                <span class="skill-category-tag">Web Dev</span>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <p class="skill-desc">DOM Manipulation, Asynchronous JS (Promises/Async-Await), Canvas animations, and Event handling.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="85%"></div>
+            </div>
+          </div>
+
+          <!-- Git & GitHub -->
+          <div class="skill-card glass-card" data-category="tools">
+            <div class="skill-head">
+              <div class="skill-icon-box git">
+                <i class="fa-brands fa-git-alt"></i>
+              </div>
+              <div class="skill-title-group">
+                <h3>Git & GitHub</h3>
+                <span class="skill-category-tag">Tools</span>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <p class="skill-desc">Version control, branching strategies, collaborative workflows, and GitHub repository management.</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" data-progress="88%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section-padding" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="project-tabs">
+          <button class="project-tab-btn active" data-project-filter="all">All Projects</button>
+          <button class="project-tab-btn" data-project-filter="ai">AI & ML</button>
+          <button class="project-tab-btn" data-project-filter="web">Web Apps</button>
+          <button class="project-tab-btn" data-project-filter="dsa">DSA & Software</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: AI Code Intelligence -->
+          <div class="project-card glass-card" data-project-category="ai">
+            <div class="project-banner">
+              <div class="project-badge">AI / Python</div>
+              <div class="project-icon-overlay">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">AI Code Inspector & Bug Predictor</h3>
+              <p class="project-description">
+                A Python-based intelligent code analysis tool that scans C++/Java codebases for potential syntax bugs, logic flaws, and time complexity bottlenecks.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">AI Fundamentals</span>
+                <span class="tag">Static Analysis</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+                <button class="project-details-btn" data-project-id="project-1">
+                  <span>Details</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: AlgoVisualizer -->
+          <div class="project-card glass-card" data-project-category="dsa">
+            <div class="project-banner visualizer-banner">
+              <div class="project-badge">DSA / JavaScript</div>
+              <div class="project-icon-overlay">
+                <i class="fa-solid fa-chart-simple"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Interactive AlgoVisualizer</h3>
+              <p class="project-description">
+                An interactive web-based visualization tool for classical sorting (Bubble, Quick, Merge) and pathfinding algorithms with real-time speed control.
+              </p>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML5 Canvas</span>
+                <span class="tag">DSA</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+                <button class="project-details-btn" data-project-id="project-2">
+                  <span>Details</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: JISCE CST Portal -->
+          <div class="project-card glass-card" data-project-category="web">
+            <div class="project-banner cst-banner">
+              <div class="project-badge">Web / Responsive</div>
+              <div class="project-icon-overlay">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">JISCE CST Academic Hub</h3>
+              <p class="project-description">
+                A responsive web portal tailored for Computer Science & Technology students featuring course materials, lab schedules, and code snippet sharing.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3 Glassmorphism</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+                <button class="project-details-btn" data-project-id="project-3">
+                  <span>Details</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Smart Java Student Management System -->
+          <div class="project-card glass-card" data-project-category="dsa">
+            <div class="project-banner java-banner">
+              <div class="project-badge">Java / OOPs</div>
+              <div class="project-icon-overlay">
+                <i class="fa-brands fa-java"></i>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Smart Campus Management System</h3>
+              <p class="project-description">
+                A modular Java application utilizing object-oriented programming, custom hash tables, and binary search trees for rapid student record retrieval.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Java</span>
+                <span class="tag">OOPs</span>
+                <span class="tag">Data Structures</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+                <button class="project-details-btn" data-project-id="project-4">
+                  <span>Details</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="more-projects-cta text-center">
+          <p>Want to see more of my code repositories?</p>
+          <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fa-brands fa-github"></i> Explore GitHub Profile
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education section-padding" id="education">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Academic Journey</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div class="college-logo-icon">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <div class="college-details">
+                <span class="degree-badge">Bachelor of Technology (B.Tech)</span>
+                <h3 class="college-name">JIS College of Engineering</h3>
+                <h4 class="stream-title">Computer Science & Technology (CST)</h4>
+              </div>
+              <div class="timeline-period">
+                <i class="fa-regular fa-calendar-days"></i>
+                <span>Undergraduate Degree</span>
+              </div>
+            </div>
+
+            <div class="timeline-body">
+              <p class="timeline-desc">
+                Pursuing comprehensive training in Computer Science fundamentals, software engineering methodologies, artificial intelligence concepts, and advanced problem solving.
+              </p>
+
+              <h5 class="coursework-heading">Key Subjects & Focus Areas:</h5>
+              <div class="coursework-tags">
+                <span class="course-tag"><i class="fa-solid fa-check"></i> Data Structures & Algorithms</span>
+                <span class="course-tag"><i class="fa-solid fa-check"></i> Object-Oriented Programming (C++ / Java)</span>
+                <span class="course-tag"><i class="fa-solid fa-check"></i> Artificial Intelligence Fundamentals</span>
+                <span class="course-tag"><i class="fa-solid fa-check"></i> Database Management Systems (DBMS)</span>
+                <span class="course-tag"><i class="fa-solid fa-check"></i> Computer Networks & Operating Systems</span>
+                <span class="course-tag"><i class="fa-solid fa-check"></i> Web Technologies & Software Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Let's Connect</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Cards -->
+          <div class="contact-info-col">
+            <div class="info-card glass-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="info-details">
+                <h4>Email Me</h4>
+                <p>Feel free to reach out via email</p>
+                <a href="mailto:akashsen.contact@example.com" class="info-link" id="email-link">akashsen.contact@example.com</a>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" title="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon linkedin-bg">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="info-details">
+                <h4>LinkedIn</h4>
+                <p>Connect professionally</p>
+                <a href="https://www.linkedin.com/in/akash-sen-9b0124389" target="_blank" rel="noopener noreferrer" class="info-link">in/akash-sen-9b0124389</a>
+              </div>
+              <a href="https://www.linkedin.com/in/akash-sen-9b0124389" target="_blank" rel="noopener noreferrer" class="ext-btn" title="Open LinkedIn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon github-bg">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="info-details">
+                <h4>GitHub</h4>
+                <p>Explore my repositories</p>
+                <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="info-link">github.com/akashsen0555-code</a>
+              </div>
+              <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="ext-btn" title="Open GitHub">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <div class="info-card glass-card">
+              <div class="info-icon location-bg">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="info-details">
+                <h4>Location</h4>
+                <p>Institution</p>
+                <span class="info-text">JIS College of Engineering, West Bengal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form UI -->
+          <div class="contact-form-col glass-card">
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-subtitle">Have a project, internship offer, or question? Send me a message below!</p>
+            
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-user input-icon"></i>
+                  <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-envelope input-icon"></i>
+                  <input type="email" id="email" name="email" placeholder="johndoe@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-tag input-icon"></i>
+                  <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Internship" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <div class="input-wrapper textarea-wrapper">
+                  <i class="fa-regular fa-comment input-icon"></i>
+                  <textarea id="message" name="message" rows="5" placeholder="Hi Akash, I'd like to talk about..." required></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <span class="logo-icon">&lt;/&gt;</span>
+            <span>Akash<span class="logo-accent">.Dev</span></span>
+          </a>
+          <p class="footer-desc">
+            Computer Science & Technology student at JIS College of Engineering. Focused on AI, DSA, and Software Engineering.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-socials">
+          <h4>Social Media</h4>
+          <div class="social-links-grid">
+            <a href="https://github.com/akashsen0555-code" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/akash-sen-9b0124389" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 <strong>Akash Sen</strong>. Designed & Built with Passion.</p>
+        <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal" id="project-modal">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-body" id="modal-body">
+        <!-- Dynamic Modal Content injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
